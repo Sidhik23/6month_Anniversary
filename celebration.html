@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Celebration &amp; Cake Cutting — 6 Months of Us</title>
+    <meta
+      name="description"
+      content="Turn on the warm celebration lights, light the 6 candles, and cut our 6-month anniversary cake."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+  </head>
+  <body>
+    <div class="ambient-warm-veil" aria-hidden="true"></div>
+    <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+    <canvas id="celebration-canvas" aria-hidden="true"></canvas>
+    <div class="page-transition-curtain" aria-hidden="true"></div>
+
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="container nav-inner">
+          <a href="index.html" class="brand-mark" aria-label="Botsoo and Khedu Home">
+            <span class="brand-monogram">B♥K</span>
+            <span class="brand-text">
+              <span class="brand-title">6 Months of Us</span>
+              <span class="brand-sub">Botsoo &amp; Khedu</span>
+            </span>
+          </a>
+
+          <nav class="nav-links" aria-label="Primary navigation">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="story.html" class="nav-link">Our Story</a>
+            <a href="celebration.html" class="nav-link is-active">Celebration</a>
+            <a href="gallery.html" class="nav-link">Memories</a>
+            <a href="promises.html" class="nav-link">Promises</a>
+          </nav>
+
+          <div class="nav-actions">
+            <button type="button" class="lights-nav-btn" data-lights-toggle aria-pressed="false">
+              <span aria-hidden="true">🕯️</span>
+              <span class="lights-label" data-lights-text>Lights On ✨</span>
+            </button>
+            <button
+              type="button"
+              class="menu-toggle"
+              data-menu-toggle
+              aria-label="Open navigation menu"
+              aria-expanded="false"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <line x1="4" y1="7" x2="20" y2="7"></line>
+                <line x1="4" y1="12" x2="20" y2="12"></line>
+                <line x1="4" y1="17" x2="20" y2="17"></line>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <div class="mobile-drawer-backdrop" data-drawer-backdrop></div>
+      <aside class="mobile-drawer" data-mobile-drawer aria-hidden="true" aria-label="Mobile navigation">
+        <div class="mobile-drawer-head">
+          <span class="brand-title">Botsoo &amp; Khedu</span>
+          <button type="button" class="drawer-close" data-drawer-close aria-label="Close menu">&times;</button>
+        </div>
+        <nav class="mobile-nav-list">
+          <a href="index.html" class="mobile-nav-link"><span>Home</span><span>→</span></a>
+          <a href="story.html" class="mobile-nav-link"><span>Our Story</span><span>→</span></a>
+          <a href="celebration.html" class="mobile-nav-link is-active"><span>Celebration &amp; Cake</span><span>✦</span></a>
+          <a href="gallery.html" class="mobile-nav-link"><span>Memories Gallery</span><span>→</span></a>
+          <a href="promises.html" class="mobile-nav-link"><span>Wishes &amp; Promises</span><span>→</span></a>
+        </nav>
+        <p class="drawer-quote">
+          “Six golden candles, one warm glow, and a wish that every month ahead feels just like this.”
+        </p>
+      </aside>
+
+      <main>
+        <section class="page-hero">
+          <div class="container">
+            <span class="eyebrow">Chapter 02 &bull; Celebration Stage</span>
+            <h1 class="display-title">Lights On &amp; Cut Our Cake</h1>
+            <p class="lead-text">
+              Switch on the warm golden lights, ignite all six candles—one for each unforgettable
+              month—and make a wish before cutting our 6-month anniversary cake, Khedu.
+            </p>
+          </div>
+        </section>
+
+        <section class="section" style="padding-top: 0.5rem">
+          <div class="container">
+            <div class="glass-card celebration-stage" id="celebration-stage">
+              <div class="garland-lights" aria-hidden="true">
+                <span class="bulb"></span>
+                <span class="bulb"></span>
+                <span class="bulb"></span>
+                <span class="bulb"></span>
+                <span class="bulb"></span>
+                <span class="bulb"></span>
+                <span class="bulb"></span>
+                <span class="bulb"></span>
+                <span class="bulb"></span>
+                <span class="bulb"></span>
+              </div>
+
+              <div class="lighting-controls">
+                <button
+                  type="button"
+                  class="btn btn-outline"
+                  data-lights-toggle
+                  aria-pressed="false"
+                >
+                  <span data-lights-text>Lights On ✨</span>
+                </button>
+
+                <label class="dimmer-box">
+                  <span>Warm Glow</span>
+                  <input
+                    type="range"
+                    min="0"
+                    max="100"
+                    value="45"
+                    data-dimmer
+                    aria-label="Adjust warm celebration light dimmer"
+                  />
+                </label>
+              </div>
+
+              <div class="cake-arena" id="cake-arena">
+                <div class="cake-glow-halo" aria-hidden="true"></div>
+
+                <div class="cake-knife" aria-hidden="true">
+                  <span class="knife-blade"></span><span class="knife-handle"></span>
+                </div>
+
+                <div class="cake-wrapper" id="cake-wrapper">
+                  <div class="cake-topper">6 Months</div>
+
+                  <div class="candles-row" role="group" aria-label="Six anniversary candles">
+                    <button type="button" class="candle" aria-label="Candle 1 — June" aria-pressed="false">
+                      <span class="candle-wick"></span>
+                      <span class="candle-flame"></span>
+                    </button>
+                    <button type="button" class="candle" aria-label="Candle 2 — July" aria-pressed="false">
+                      <span class="candle-wick"></span>
+                      <span class="candle-flame"></span>
+                    </button>
+                    <button type="button" class="candle" aria-label="Candle 3 — August" aria-pressed="false">
+                      <span class="candle-wick"></span>
+                      <span class="candle-flame"></span>
+                    </button>
+                    <button type="button" class="candle" aria-label="Candle 4 — September" aria-pressed="false">
+                      <span class="candle-wick"></span>
+                      <span class="candle-flame"></span>
+                    </button>
+                    <button type="button" class="candle" aria-label="Candle 5 — October" aria-pressed="false">
+                      <span class="candle-wick"></span>
+                      <span class="candle-flame"></span>
+                    </button>
+                    <button type="button" class="candle" aria-label="Candle 6 — November & December" aria-pressed="false">
+                      <span class="candle-wick"></span>
+                      <span class="candle-flame"></span>
+                    </button>
+                  </div>
+
+                  <div class="cake-tier cake-tier-top"></div>
+                  <div class="cake-tier cake-tier-bottom">
+                    <span class="cake-plaque">Botsoo ♥ Khedu</span>
+                  </div>
+                  <div class="cake-plate"></div>
+                </div>
+
+                <div class="cake-slice-wedge" aria-hidden="true"></div>
+              </div>
+
+              <p class="cake-status-hint" id="cake-status-hint" aria-live="polite">
+                Step 1: Tap “Light All Candles” (or tap each candle) to begin.
+              </p>
+
+              <div class="celebration-actions">
+                <button type="button" class="btn btn-outline" data-light-candles>
+                  🕯️ Light All 6 Candles
+                </button>
+                <button type="button" class="btn btn-gold" data-cut-cake>
+                  ✨ Make a Wish &amp; Cut the Cake
+                </button>
+                <button type="button" class="btn btn-ruby" data-reset-cake hidden>
+                  ↻ Relight &amp; Replay
+                </button>
+              </div>
+
+              <div class="toast-reveal" id="toast-reveal" aria-live="polite">
+                <div class="photo-frame toast-cameo">
+                  <img
+                    src="assets/photo-5.jpg"
+                    alt="Botsoo and Khedu gazing lovingly at each other"
+                  />
+                  <div class="photo-placeholder">
+                    <span class="photo-placeholder-icon">✦</span>
+                    <span class="photo-placeholder-file">assets/photo-5.jpg</span>
+                  </div>
+                </div>
+                <span class="script-accent" style="font-size: 2.1rem; display: block">
+                  Happy 6 Months, My Khedu!
+                </span>
+                <h3>A Golden Toast to Botsoo &amp; Khedu</h3>
+                <p style="margin: 0 0 1.25rem; color: var(--moonlight)">
+                  Here’s to six months of holding on, cheering each other up, gazing like nobody else
+                  is in the room, and building a love that feels both calm and electric. May every slice
+                  of life ahead taste this sweet with you, Tithi.
+                </p>
+                <a href="gallery.html" class="btn btn-gold">Walk Through Our 10 Memories &rarr;</a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container">
+          <div class="footer-names">Botsoo &amp; Khedu</div>
+          <div>6 Months of Us &bull; Candlelight, Laughter &amp; Gold</div>
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="index.html">Home</a>
+            <a href="story.html">Our Story</a>
+            <a href="celebration.html">Celebration</a>
+            <a href="gallery.html">Memories</a>
+            <a href="promises.html">Promises</a>
+          </nav>
+        </div>
+      </footer>
+    </div>
+
+    <script src="js/audio.js"></script>
+    <script src="js/transitions.js"></script>
+  </body>
+</html>

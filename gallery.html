@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Memories Gallery — 6 Months of Us</title>
+    <meta
+      name="description"
+      content="Ten treasured frames of Botsoo and Khedu — temple visits, golden sarees, forehead kisses, and hands held tight."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+  </head>
+  <body>
+    <div class="ambient-warm-veil" aria-hidden="true"></div>
+    <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+    <div class="page-transition-curtain" aria-hidden="true"></div>
+
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="container nav-inner">
+          <a href="index.html" class="brand-mark" aria-label="Botsoo and Khedu Home">
+            <span class="brand-monogram">B♥K</span>
+            <span class="brand-text">
+              <span class="brand-title">6 Months of Us</span>
+              <span class="brand-sub">Botsoo &amp; Khedu</span>
+            </span>
+          </a>
+
+          <nav class="nav-links" aria-label="Primary navigation">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="story.html" class="nav-link">Our Story</a>
+            <a href="celebration.html" class="nav-link">Celebration</a>
+            <a href="gallery.html" class="nav-link is-active">Memories</a>
+            <a href="promises.html" class="nav-link">Promises</a>
+          </nav>
+
+          <div class="nav-actions">
+            <button type="button" class="lights-nav-btn" data-lights-toggle aria-pressed="false">
+              <span aria-hidden="true">🕯️</span>
+              <span class="lights-label" data-lights-text>Lights On ✨</span>
+            </button>
+            <button
+              type="button"
+              class="menu-toggle"
+              data-menu-toggle
+              aria-label="Open navigation menu"
+              aria-expanded="false"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <line x1="4" y1="7" x2="20" y2="7"></line>
+                <line x1="4" y1="12" x2="20" y2="12"></line>
+                <line x1="4" y1="17" x2="20" y2="17"></line>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <div class="mobile-drawer-backdrop" data-drawer-backdrop></div>
+      <aside class="mobile-drawer" data-mobile-drawer aria-hidden="true" aria-label="Mobile navigation">
+        <div class="mobile-drawer-head">
+          <span class="brand-title">Botsoo &amp; Khedu</span>
+          <button type="button" class="drawer-close" data-drawer-close aria-label="Close menu">&times;</button>
+        </div>
+        <nav class="mobile-nav-list">
+          <a href="index.html" class="mobile-nav-link"><span>Home</span><span>→</span></a>
+          <a href="story.html" class="mobile-nav-link"><span>Our Story</span><span>→</span></a>
+          <a href="celebration.html" class="mobile-nav-link"><span>Celebration &amp; Cake</span><span>→</span></a>
+          <a href="gallery.html" class="mobile-nav-link is-active"><span>Memories Gallery</span><span>✦</span></a>
+          <a href="promises.html" class="mobile-nav-link"><span>Wishes &amp; Promises</span><span>→</span></a>
+        </nav>
+        <p class="drawer-quote">
+          “Every photograph here holds a moment I never wanted to end.”
+        </p>
+      </aside>
+
+      <main>
+        <section class="page-hero">
+          <div class="container">
+            <span class="eyebrow">Chapter 03 &bull; Our Memories</span>
+            <h1 class="display-title">Ten Frames of Botsoo &amp; Khedu</h1>
+            <p class="lead-text">
+              Tap any photograph to open it in full view. Every single frame—from festive temple lights
+              to your sunlit sarees and quiet hand-holds—is a piece of my heart.
+            </p>
+          </div>
+        </section>
+
+        <section class="section" style="padding-top: 0.5rem">
+          <div class="container">
+            <div class="gallery-filters" role="group" aria-label="Filter memories by moment">
+              <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">
+                All (10)
+              </button>
+              <button type="button" class="filter-btn" data-filter="together" aria-pressed="false">
+                Together
+              </button>
+              <button type="button" class="filter-btn" data-filter="khedu" aria-pressed="false">
+                Khedu
+              </button>
+              <button type="button" class="filter-btn" data-filter="special" aria-pressed="false">
+                Special Moments
+              </button>
+            </div>
+
+            <div class="gallery-grid" data-gallery-grid>
+              <!-- Photo 1 -->
+              <button
+                type="button"
+                class="gallery-card reveal"
+                data-categories="together special"
+                data-src="assets/photo-1.jpg"
+                data-tag="Together &bull; Special Moment"
+                data-title="Prayers Under Festive Temple Lights"
+                data-desc="Standing together at the temple with our offering basket, bathed in warm lights—quietly thanking destiny for bringing us here."
+              >
+                <div class="photo-frame gallery-photo">
+                  <img
+                    src="assets/photo-1.jpg"
+                    alt="Temple couple portrait in festive lights with basket"
+                  />
+                  <div class="photo-placeholder">
+                    <span class="photo-placeholder-icon">✦</span>
+                    <span class="photo-placeholder-title">Temple Couple Portrait in Festive Lights</span>
+                    <span class="photo-placeholder-file">assets/photo-1.jpg</span>
+                  </div>
+                </div>
+                <div class="gallery-meta">
+                  <span class="gallery-tag">Together &bull; Special Moment</span>
+                  <h2 class="gallery-caption">Prayers Under Festive Temple Lights</h2>
+                  <p class="gallery-sub">Warm lights, sacred calm, and your hand beside mine.</p>
+                </div>
+              </button>
+
+              <!-- Photo 2 -->
+              <button
+                type="button"
+                class="gallery-card reveal"
+                data-categories="khedu"
+                data-src="assets/photo-2.jpg"
+                data-tag="Khedu"
+                data-title="Effortless Sunshine in Tinted Shades"
+                data-desc="That effortless outdoor glow—cool sunglasses, warm sunlight, and the smile that always steals my breath."
+              >
+                <div class="photo-frame gallery-photo">
+                  <img
+                    src="assets/photo-2.jpg"
+                    alt="Khedu solo portrait wearing tinted sunglasses outdoors"
+                  />
+                  <div class="photo-placeholder">
+                    <span class="photo-placeholder-icon">✦</span>
+                    <span class="photo-placeholder-title">Khedu in Tinted Sunglasses Outdoors</span>
+                    <span class="photo-placeholder-file">assets/photo-2.jpg</span>
+                  </div>
+                </div>
+                <div class="gallery-meta">
+                  <span class="gallery-tag">Khedu</span>
+                  <h2 class="gallery-caption">Effortless Sunshine in Tinted Shades</h2>
+                  <p class="gallery-sub">My favorite view under an open sky.</p>
+                </div>
+              </button>
+
+              <!-- Photo 3 -->
+              <button
+                type="button"
+                class="gallery-card reveal"
+                data-categories="together"
+                data-src="assets/photo-3.jpg"
+                data-tag="Together"
+                data-title="Dressed in Tradition, Standing as One"
+                data-desc="Side by side in patterned ethnic outfits—a portrait that feels like a timeless celebration of us."
+              >
+                <div class="photo-frame gallery-photo">
+                  <img
+                    src="assets/photo-3.jpg"
+                    alt="Couple standing together in patterned ethnic outfits"
+                  />
+                  <div class="photo-placeholder">
+                    <span class="photo-placeholder-icon">✦</span>
+                    <span class="photo-placeholder-title">Couple in Patterned Ethnic Outfits</span>
+                    <span class="photo-placeholder-file">assets/photo-3.jpg</span>
+                  </div>
+                </div>
+                <div class="gallery-meta">
+                  <span class="gallery-tag">Together</span>
+                  <h2 class="gallery-caption">Dressed in Tradition, Standing as One</h2>
+                  <p class="gallery-sub">Every festive memory shines brighter beside you.</p>
+                </div>
+              </button>
+
+              <!-- Photo 4 -->
+              <button
+                type="button"
+                class="gallery-card reveal"
+                data-categories="khedu"
+                data-src="assets/photo-4.jpg"
+                data-tag="Khedu"
+                data-title="Grace in Black Printed Kurti"
+                data-desc="Simple, poised, and unforgettable—one look at you in that black printed kurti and the whole day pauses."
+              >
+                <div class="photo-frame gallery-photo">
+                  <img
+                    src="assets/photo-4.jpg"
+                    alt="Khedu solo portrait in black printed kurti"
+                  />
+                  <div class="photo-placeholder">
+                    <span class="photo-placeholder-icon">✦</span>
+                    <span class="photo-placeholder-title">Khedu in Black Printed Kurti</span>
+                    <span class="photo-placeholder-file">assets/photo-4.jpg</span>
+                  </div>
+                </div>
+                <div class="gallery-meta">
+                  <span class="gallery-tag">Khedu</span>
+                  <h2 class="gallery-caption">Grace in Black Printed Kurti</h2>
+                  <p class="gallery-sub">Quiet elegance that stays on my mind all week.</p>
+                </div>
+              </button>
+
+              <!-- Photo 5 -->
+              <button
+                type="button"
+                class="gallery-card reveal"
+                data-categories="together special"
+                data-src="assets/photo-5.jpg"
+                data-tag="Together &bull; Special Moment"
+                data-title="Lost in Each Other’s Eyes"
+                data-desc="A whole festive evening unfolding around us, yet all we noticed was the warmth in each other’s gaze."
+              >
+                <div class="photo-frame gallery-photo">
+                  <img
+                    src="assets/photo-5.jpg"
+                    alt="Couple gazing lovingly at each other in festive setting"
+                  />
+                  <div class="photo-placeholder">
+                    <span class="photo-placeholder-icon">✦</span>
+                    <span class="photo-placeholder-title">Gazing Lovingly in Festive Setting</span>
+                    <span class="photo-placeholder-file">assets/photo-5.jpg</span>
+                  </div>
+                </div>
+                <div class="gallery-meta">
+                  <span class="gallery-tag">Together &bull; Special Moment</span>
+                  <h2 class="gallery-caption">Lost in Each Other’s Eyes</h2>
+                  <p class="gallery-sub">When the whole crowd blurs into golden bokeh.</p>
+                </div>
+              </button>
+
+              <!-- Photo 6 -->
+              <button
+                type="button"
+                class="gallery-card reveal"
+                data-categories="khedu"
+                data-src="assets/photo-6.jpg"
+                data-tag="Khedu"
+                data-title="Blue &amp; Gold Saree in Golden Hour"
+                data-desc="Warm afternoon sunlight kissing the blue and gold weaves of your saree—pure poetry in a single frame."
+              >
+                <div class="photo-frame gallery-photo">
+                  <img
+                    src="assets/photo-6.jpg"
+                    alt="Khedu solo portrait in blue and gold saree in warm sunlight"
+                  />
+                  <div class="photo-placeholder">
+                    <span class="photo-placeholder-icon">✦</span>
+                    <span class="photo-placeholder-title">Blue &amp; Gold Saree in Warm Sunlight</span>
+                    <span class="photo-placeholder-file">assets/photo-6.jpg</span>
+                  </div>
+                </div>
+                <div class="gallery-meta">
+                  <span class="gallery-tag">Khedu</span>
+                  <h2 class="gallery-caption">Blue &amp; Gold Saree in Golden Hour</h2>
+                  <p class="gallery-sub">Sunlight has nothing on the way you glow.</p>
+                </div>
+              </button>
+
+              <!-- Photo 7 -->
+              <button
+                type="button"
+                class="gallery-card reveal"
+                data-categories="khedu"
+                data-src="assets/photo-7.jpg"
+                data-tag="Khedu"
+                data-title="Framed by the Doorway"
+                data-desc="Standing softly by the doorway in blue and gold—looking straight out of a timeless cinema still."
+              >
+                <div class="photo-frame gallery-photo">
+                  <img
+                    src="assets/photo-7.jpg"
+                    alt="Khedu solo portrait in blue and gold saree by doorway"
+                  />
+                  <div class="photo-placeholder">
+                    <span class="photo-placeholder-icon">✦</span>
+                    <span class="photo-placeholder-title">Blue &amp; Gold Saree by Doorway</span>
+                    <span class="photo-placeholder-file">assets/photo-7.jpg</span>
+                  </div>
+                </div>
+                <div class="gallery-meta">
+                  <span class="gallery-tag">Khedu</span>
+                  <h2 class="gallery-caption">Framed by the Doorway</h2>
+                  <p class="gallery-sub">Every detail of you is unforgettable, Tithi.</p>
+                </div>
+              </button>
+
+              <!-- Photo 8 -->
+              <button
+                type="button"
+                class="gallery-card reveal"
+                data-categories="together special"
+                data-src="assets/photo-8.jpg"
+                data-tag="Together &bull; Special Moment"
+                data-title="A Tender Forehead Kiss"
+                data-desc="My favorite promise without a single spoken word—a gentle forehead kiss saying you are always safe with me."
+              >
+                <div class="photo-frame gallery-photo">
+                  <img
+                    src="assets/photo-8.jpg"
+                    alt="Tender forehead kiss moment between Botsoo and Khedu"
+                  />
+                  <div class="photo-placeholder">
+                    <span class="photo-placeholder-icon">✦</span>
+                    <span class="photo-placeholder-title">Tender Forehead Kiss Moment</span>
+                    <span class="photo-placeholder-file">assets/photo-8.jpg</span>
+                  </div>
+                </div>
+                <div class="gallery-meta">
+                  <span class="gallery-tag">Together &bull; Special Moment</span>
+                  <h2 class="gallery-caption">A Tender Forehead Kiss</h2>
+                  <p class="gallery-sub">Pure tenderness, captured forever.</p>
+                </div>
+              </button>
+
+              <!-- Photo 9 -->
+              <button
+                type="button"
+                class="gallery-card reveal"
+                data-categories="khedu special"
+                data-src="assets/photo-9.jpg"
+                data-tag="Khedu &bull; Special Moment"
+                data-title="Royal in Dark Blue, Gold &amp; Jewels"
+                data-desc="Adorned in traditional jewelry and deep midnight-blue and gold—regal, radiant, and wholly mine."
+              >
+                <div class="photo-frame gallery-photo">
+                  <img
+                    src="assets/photo-9.jpg"
+                    alt="Khedu portrait in dark blue and gold saree with traditional jewelry"
+                  />
+                  <div class="photo-placeholder">
+                    <span class="photo-placeholder-icon">✦</span>
+                    <span class="photo-placeholder-title">Dark Blue &amp; Gold Saree with Jewelry</span>
+                    <span class="photo-placeholder-file">assets/photo-9.jpg</span>
+                  </div>
+                </div>
+                <div class="gallery-meta">
+                  <span class="gallery-tag">Khedu &bull; Special Moment</span>
+                  <h2 class="gallery-caption">Royal in Dark Blue, Gold &amp; Jewels</h2>
+                  <p class="gallery-sub">Midnight blue and champagne gold made for you.</p>
+                </div>
+              </button>
+
+              <!-- Photo 10 -->
+              <button
+                type="button"
+                class="gallery-card is-closing reveal"
+                data-categories="together special"
+                data-src="assets/photo-10.jpg"
+                data-tag="Together &bull; Special Moment"
+                data-title="Hand in Hand Through Every Season"
+                data-desc="The simplest gesture and the deepest comfort—Botsoo and Khedu holding hands, ready for every month ahead."
+              >
+                <div class="photo-frame gallery-photo photo-center">
+                  <img
+                    src="assets/photo-10.jpg"
+                    alt="Close-up of Botsoo and Khedu holding hands together"
+                  />
+                  <div class="photo-placeholder">
+                    <span class="photo-placeholder-icon">✦</span>
+                    <span class="photo-placeholder-title">Botsoo &amp; Khedu Holding Hands</span>
+                    <span class="photo-placeholder-file">assets/photo-10.jpg</span>
+                  </div>
+                </div>
+                <div class="gallery-meta">
+                  <span class="gallery-tag">Together &bull; Special Moment</span>
+                  <h2 class="gallery-caption">Hand in Hand Through Every Season</h2>
+                  <p class="gallery-sub">Six months down, a lifetime of holding on to go.</p>
+                </div>
+              </button>
+            </div>
+
+            <div class="hero-cta-row" style="justify-content: center; margin-top: 2.5rem">
+              <a href="promises.html" class="btn btn-gold">Read Wishes &amp; Forever Promises &rarr;</a>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Lightbox Modal -->
+      <div
+        class="lightbox"
+        id="lightbox"
+        role="dialog"
+        aria-modal="true"
+        aria-hidden="true"
+        aria-label="Memory photo viewer"
+      >
+        <div class="lightbox-dialog">
+          <div class="lightbox-top">
+            <span data-lightbox-count>1 / 10</span>
+            <button type="button" class="lightbox-close" data-lightbox-close aria-label="Close photo viewer">
+              &times;
+            </button>
+          </div>
+
+          <div class="photo-frame lightbox-media">
+            <img src="" alt="" data-lightbox-img />
+            <div class="photo-placeholder">
+              <span class="photo-placeholder-icon">✦</span>
+              <span class="photo-placeholder-title" data-lightbox-placeholder-title>Memory Frame</span>
+              <span class="photo-placeholder-file" data-lightbox-file>assets/photo-1.jpg</span>
+            </div>
+          </div>
+
+          <div class="lightbox-caption-box">
+            <div>
+              <span class="gallery-tag" data-lightbox-tag>Together</span>
+              <h3 data-lightbox-title>Memory Title</h3>
+              <p data-lightbox-desc>Memory description</p>
+            </div>
+            <div class="lightbox-nav">
+              <button type="button" class="btn btn-outline" data-lightbox-prev>&larr; Previous</button>
+              <button type="button" class="btn btn-gold" data-lightbox-next>Next &rarr;</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="site-footer">
+        <div class="container">
+          <div class="footer-names">Botsoo &amp; Khedu</div>
+          <div>6 Months of Us &bull; Ten Treasured Memories</div>
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="index.html">Home</a>
+            <a href="story.html">Our Story</a>
+            <a href="celebration.html">Celebration</a>
+            <a href="gallery.html">Memories</a>
+            <a href="promises.html">Promises</a>
+          </nav>
+        </div>
+      </footer>
+    </div>
+
+    <script src="js/audio.js"></script>
+    <script src="js/transitions.js"></script>
+  </body>
+</html>
